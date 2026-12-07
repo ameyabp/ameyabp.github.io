@@ -24,7 +24,7 @@ export const projects_list = [
         'description': 'Created an interactive dashboard for visual analysis of historical commercial whale hunting. The dashboard is aimed to facilitate inferring spatial distribution of whale populations from the catch numbers and the whale search effort, eventually helping in whale conservation efforts.',
         'buttons': [
             {
-                'url': 'https://observablehq.com/@whales/whale-vis-dashboard-expedition-routes',
+                'url': 'http://whalevis.ameyapatil249.workers.dev/',
                 'text': 'Dashboard'
             },
             {
